@@ -1,0 +1,18 @@
+0 verbose cli E:\UberNova-fullstack\.tools\node-v24.18.0-win-x64\node.exe E:\UberNova-fullstack\.tools\node-v24.18.0-win-x64\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:E:\UberNova-fullstack\.tools\node-v24.18.0-win-x64\node_modules\npm\npmrc
+4 silly config load:file:E:\UberNova-fullstack\frontend\.npmrc
+5 silly config load:file:C:\Users\Dell\.npmrc
+6 silly config load:file:E:\UberNova-fullstack\frontend\etc\npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build" "--prefix" "frontend"
+9 verbose logfile logs-max:10 dir:E:\UberNova-fullstack\.npm-cache\_logs\2026-07-02T15_46_27_096Z-
+10 verbose logfile E:\UberNova-fullstack\.npm-cache\_logs\2026-07-02T15_46_27_096Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd E:\UberNova-fullstack
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v24.18.0
+15 verbose npm  v11.16.0
+16 verbose exit 0
+17 info ok
